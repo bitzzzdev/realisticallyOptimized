@@ -1,3 +1,14 @@
+## ⚠️ Repository Moved to bitzzdev Organization
+
+This repository has been moved to the **bitzzdev organization**.
+
+**New location:** https://github.com/bitzzdev/realisticallyOptimized
+
+Please use the organization repository for all future work. This personal repository is kept for reference only.
+
+---
+
+
 # RealisticallyOptimized Shader
 
 ## Overview
